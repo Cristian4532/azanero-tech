@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c233c">
+    <meta name="description" content="Azañero Tech - Componentes de computadora y hardware de alto rendimiento. Comercio conversacional vía WhatsApp Business. Envíos a todo el Perú.">
+    <title>Azañero Tech | Componentes PC & Hardware - Cristian Daniel Azañero Capuñay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/png" href="assets/img/logo-azanero.png">
+</head>
+<body>
+    <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+    <header class="header" role="banner">
+        <div class="container header-inner">
+            <a href="#" class="logo" aria-label="Azañero Tech - Inicio">
+                <img src="assets/img/logo-azanero.png" alt="Azañero Tech" class="logo-icon" style="width: 44px; height: 44px; border-radius: var(--radius-lg);">
+                <div class="logo-text"><span class="logo-name">AZAÑERO TECH</span><span class="logo-subtitle">Cristian Daniel Azañero Capuñay</span></div>
+            </a>
+            <div class="search-box" role="search">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                    <input type="search" class="search-input" id="mainSearchInput" placeholder="Buscar: RTX, Ryzen, SSD, Corsair, ASUS..." autocomplete="off" aria-label="Buscar productos" spellcheck="false">
+                    <button class="search-clear" id="mainSearchClear" aria-label="Limpiar búsqueda"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="search-results" id="searchResults" role="listbox" aria-label="Resultados de búsqueda"></div>
+            </div>
+            <div class="header-actions">
+                <a href="https://www.facebook.com/profile.php?id=61597201393091" target="_blank" rel="noopener noreferrer" class="social-link facebook" aria-label="Fan Page Azañero Tech"><i class="fab fa-facebook-f"></i></a>
+                <button class="cart-toggle" id="cartToggle" aria-label="Carrito de compras" aria-expanded="false"><i class="fas fa-shopping-cart"></i><span class="cart-count" id="cartCount" aria-hidden="true">0</span></button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="sidebar"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+    <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="main-nav-inner">
+            <ul class="main-nav-list" id="mainNavList" role="menubar">
+                <li class="main-nav-item" role="none"><button class="main-nav-link active" data-nav="inicio" role="menuitem" aria-current="page"><i class="fas fa-home"></i> INICIO</button></li>
+                <li class="main-nav-item" role="none"><button class="main-nav-link" data-nav="laptops" role="menuitem"><i class="fas fa-laptop"></i> LAPTOPS</button></li>
+                <li class="main-nav-item" role="none"><button class="main-nav-link" data-nav="marcas" role="menuitem" aria-haspopup="true" aria-expanded="false"><i class="fas fa-tags"></i> MARCAS <i class="fas fa-chevron-down chevron"></i></button>
+                    <div class="main-nav-dropdown" role="menu" aria-label="Marcas disponibles">
+                        <div class="main-nav-dropdown-header"><span class="main-nav-dropdown-title">TODAS LAS MARCAS</span></div>
+                        <ul class="main-nav-dropdown-list" role="list">
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="gigabyte" role="menuitem">GIGABYTE</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="intel" role="menuitem">INTEL</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="kingston" role="menuitem">KINGSTON</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="amd" role="menuitem">AMD</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="nvidia" role="menuitem">NVIDIA</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="asus" role="menuitem">ASUS</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="msi" role="menuitem">MSI</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="corsair" role="menuitem">CORSAIR</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="samsung" role="menuitem">SAMSUNG</button></li>
+                            <li class="main-nav-dropdown-item" role="none"><button class="main-nav-dropdown-link" data-brand="lenovo" role="menuitem">LENOVO</button></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="main-nav-item" role="none"><button class="main-nav-link" data-nav="ofertas" role="menuitem"><i class="fas fa-tag"></i> OFERTAS</button></li>
+                <li class="main-nav-item" role="none"><button class="main-nav-link" data-nav="contacto" role="menuitem"><i class="fas fa-headset"></i> CONTACTO</button></li>
+            </ul>
+            <button class="main-nav-toggle" id="mainNavToggle" aria-label="Abrir menú principal" aria-expanded="false" aria-controls="mainNavList"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+    <section class="hero" aria-labelledby="heroTitle">
+        <div class="container hero-inner">
+            <div class="hero-banner">
+                <img src="assets/img/banner-azanero.png" alt="Banner Azañero Tech" class="hero-banner-img">
+            </div>
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <span class="hero-badge"><i class="fas fa-fire"></i> Laptops y Componentes PC</span>
+                    <h1 id="heroTitle" class="hero-title">Potencia tu Setup con <span>Azañero Tech</span></h1>
+                    <p class="hero-subtitle">Componentes de alto rendimiento para gamers y creadores. Fundado por <strong>Cristian Daniel Azañero Capuñay</strong>. Asesoría experta, garantía directa y envíos a todo el Perú.</p>
+                    <div class="hero-actions">
+                        <a href="#catalogo" class="btn btn-primary btn-lg"><i class="fas fa-microchip"></i> Explorar Catálogo</a>
+                        <a href="https://wa.me/51999888777?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20componentes%20de%20PC" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg"><i class="fab fa-whatsapp"></i> Asesoría WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hero-cards">
+                    <div class="hero-card whatsapp">
+                        <div class="hero-card-icon"><i class="fab fa-whatsapp"></i></div>
+                        <h3 class="hero-card-title">WhatsApp Business</h3>
+                        <p class="hero-card-text">Respuesta en minutos. Cotizaciones, stock y soporte técnico directo.</p>
+                        <a href="https://wa.me/51999888777?text=Hola,%20quiero%20cotizar%20componentes%20de%20PC" target="_blank" rel="noopener noreferrer" class="hero-card-link"><i class="fas fa-arrow-right"></i> Chatear ahora</a>
+                    </div>
+                    <div class="hero-card facebook">
+                        <div class="hero-card-icon"><i class="fab fa-facebook-f"></i></div>
+                        <h3 class="hero-card-title">Fan Page Facebook</h3>
+                        <p class="hero-card-text">Síguenos para ofertas exclusivas y novedades de componentes PC.</p>
+                        <a href="https://www.facebook.com/profile.php?id=61597201393091" target="_blank" rel="noopener noreferrer" class="hero-card-link"><i class="fas fa-arrow-right"></i> Visitar página</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <main class="main" role="main" id="catalogo">
+        <div class="container">
+            <div class="main-grid">
+                <aside class="sidebar" id="sidebar" role="complementary" aria-label="Filtros de productos">
+                    <div class="filter-section">
+                        <button class="filter-title" data-filter="categoria" aria-expanded="true"><span>Categoría</span><i class="fas fa-chevron-down chevron" aria-hidden="true"></i></button>
+                        <div class="filter-content" id="filter-categoria">
+                            <label class="filter-option"><input type="checkbox" name="categoria" value="laptops"><span>Laptops</span><span class="count">2</span></label>
+                            <label class="filter-option"><input type="checkbox" name="categoria" value="tarjetas-graficas"><span>Tarjetas Gráficas</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="categoria" value="procesadores"><span>Procesadores</span><span class="count">2</span></label>
+                            <label class="filter-option"><input type="checkbox" name="categoria" value="placas-madre"><span>Placas Madre</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="categoria" value="memorias-ram"><span>Memorias RAM</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="categoria" value="almacenamiento"><span>Almacenamiento</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="categoria" value="fuentes-cases"><span>Fuentes de Poder</span><span class="count">1</span></label>
+                        </div>
+                    </div>
+                    <div class="filter-section">
+                        <button class="filter-title" data-filter="marca" aria-expanded="true"><span>Marca</span><i class="fas fa-chevron-down chevron" aria-hidden="true"></i></button>
+                        <div class="filter-content" id="filter-marca">
+                            <label class="filter-option"><input type="checkbox" name="marca" value="gigabyte"><span>Gigabyte</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="marca" value="intel"><span>Intel</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="marca" value="kingston"><span>Kingston</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="marca" value="amd"><span>AMD</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="marca" value="asus"><span>ASUS</span><span class="count">2</span></label>
+                            <label class="filter-option"><input type="checkbox" name="marca" value="corsair"><span>Corsair</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="marca" value="samsung"><span>Samsung</span><span class="count">1</span></label>
+                            <label class="filter-option"><input type="checkbox" name="marca" value="lenovo"><span>Lenovo</span><span class="count">1</span></label>
+                        </div>
+                    </div>
+                    <div class="filter-section">
+                        <button class="filter-title" data-filter="precio" aria-expanded="true"><span>Rango de Precio</span><i class="fas fa-chevron-down chevron" aria-hidden="true"></i></button>
+                        <div class="filter-content" id="filter-precio">
+                            <div class="price-range">
+                                <div class="price-inputs"><input type="number" class="input" id="priceMin" placeholder="Mín" min="0" step="100" aria-label="Precio mínimo"><input type="number" class="input" id="priceMax" placeholder="Máx" min="0" step="100" aria-label="Precio máximo"></div>
+                                <input type="range" class="price-slider" id="priceSlider" min="0" max="7000" value="7000" aria-label="Precio máximo">
+                                <div class="flex justify-between text-xs text-primary-500"><span>S/ 0</span><span>S/ 7,000+</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="filter-section">
+                        <div class="filter-actions">
+                            <button class="btn btn-primary flex-1" id="applyFilters"><i class="fas fa-filter"></i> Aplicar</button>
+                            <button class="btn btn-secondary flex-1" id="clearFilters"><i class="fas fa-undo"></i> Limpiar</button>
+                        </div>
+                    </div>
+                </aside>
+                <section class="catalog" aria-labelledby="catalogTitle">
+                    <div class="catalog-header">
+                        <div>
+                            <h1 id="catalogTitle" class="catalog-title">Componentes de PC</h1>
+                            <p class="catalog-count"><strong id="productCount">9</strong> productos disponibles</p>
+                        </div>
+                        <div class="catalog-toolbar">
+                            <select class="input select sort-select" id="sortSelect" aria-label="Ordenar por"><option value="destacados">Destacados</option><option value="precio-asc">Precio: Menor a Mayor</option><option value="precio-desc">Precio: Mayor a Menor</option><option value="nombre-asc">Nombre: A - Z</option><option value="nombre-desc">Nombre: Z - A</option></select>
+                            <div class="view-toggle" role="group" aria-label="Cambiar vista"><button class="view-btn active" data-view="grid" aria-label="Vista en cuadrícula" aria-pressed="true"><i class="fas fa-th"></i></button><button class="view-btn" data-view="list" aria-label="Vista en lista" aria-pressed="false"><i class="fas fa-list"></i></button></div>
+                            <button class="btn btn-secondary btn-sm" id="toggleSidebar" aria-label="Mostrar filtros" style="display: none;"><i class="fas fa-filter"></i> Filtros</button>
+                        </div>
+                    </div>
+                    <div class="products-grid" id="productsGrid" role="list" aria-label="Lista de productos"></div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo" aria-label="Azañero Tech - Inicio">
+                        <img src="assets/img/logo-azanero.png" alt="Azañero Tech" class="logo-icon" style="width: 44px; height: 44px; border-radius: var(--radius-lg);">
+                        <div class="logo-text"><span class="logo-name">AZAÑERO TECH</span><span class="logo-subtitle">Cristian Daniel Azañero Capuñay</span></div>
+                    </a>
+                    <p>Tu tienda especializada en componentes de computadora y hardware de alto rendimiento. Comercio conversacional vía WhatsApp Business. Envíos a todo el Perú.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/profile.php?id=61597201393091" target="_blank" rel="noopener noreferrer" class="footer-social-link facebook" aria-label="Fan Page"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/51999888777" target="_blank" rel="noopener noreferrer" class="footer-social-link whatsapp" aria-label="WhatsApp Business"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <nav class="footer-nav" aria-label="Enlaces rápidos">
+                    <h3 class="footer-title">Navegación</h3>
+                    <div class="footer-links"><a href="#" class="footer-link">Inicio</a><a href="#" class="footer-link">Catálogo</a><a href="#" class="footer-link">Ofertas</a><a href="#" class="footer-link">Novedades</a><a href="#" class="footer-link">Marcas</a></div>
+                </nav>
+                <nav class="footer-nav" aria-label="Atención al cliente">
+                    <h3 class="footer-title">Atención al Cliente</h3>
+                    <div class="footer-links"><a href="#" class="footer-link">Garantía y Devoluciones</a><a href="#" class="footer-link">Envíos y Entregas</a><a href="#" class="footer-link">Métodos de Pago</a><a href="#" class="footer-link">Preguntas Frecuentes</a><a href="#" class="footer-link">Términos y Condiciones</a></div>
+                </nav>
+                <div class="footer-contact" aria-label="Contacto">
+                    <h3 class="footer-title">Contacto</h3>
+                    <a href="https://wa.me/51999888777?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20componentes%20de%20PC" target="_blank" rel="noopener noreferrer" class="contact-item"><i class="fab fa-whatsapp"></i><span>WhatsApp Business: +51 999 888 777</span></a>
+                    <a href="mailto:ventas@azanertech.pe" class="contact-item"><i class="fas fa-envelope"></i><span>ventas@azanertech.pe</span></a>
+                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Jr. Los Ingenieros 123, San Isidro, Lima, Perú</span></div>
+                    <div class="contact-item"><i class="fas fa-clock"></i><span>Lun - Sáb: 9:00 AM - 6:00 PM</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 AZAÑERO TECH - Cristian Daniel Azañero Capuñay. Todos los derechos reservados.</                <div class="footer-badges"><span class="footer-badge prestashop"><i class="fas fa-shop"></i> Compatible con PrestaShop 8.x</span><span class="footer-badge"><i class="fas fa-lock"></i> Pago Seguro</span><span class="footer-badge"><i class="fas fa-truck"></i> Envío Nacional</span><span class="footer-badge"><a href="database/prestashop_azanero_tech.sql" download class="footer-badge-link"><i class="fas fa-download"></i> Descargar SQL</a></span><span class="footer-badge"><a href="import/productos_prestashop.csv" download class="footer-badge-link"><i class="fas fa-download"></i> Descargar CSV</a></span></div>
+            </div>
+        </div>
+    </footer>
+    <div class="whatsapp-float" aria-label="Contactar por WhatsApp Business">
+        <a href="https://wa.me/51999888777?text=Hola,%20quiero%20cotizar%20componentes%20de%20PC" target="_blank" rel="noopener noreferrer" class="whatsapp-float-btn" aria-label="Chat WhatsApp Business"><i class="fab fa-whatsapp"></i><span class="whatsapp-tooltip">Asesoría Gratis por WhatsApp</span></a>
+    </div>
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba" style="display: none;"><i class="fas fa-chevron-up"></i></button>
+    <div class="backdrop" id="cartBackdrop" aria-hidden="true"></div>
+    <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Carrito de compras">
+        <div class="cart-header"><h2 class="cart-title"><i class="fas fa-shopping-cart"></i> Carrito (<span id="cartItemsCount">0</span>)</h2><button class="cart-close" id="cartClose" aria-label="Cerrar carrito"><i class="fas fa-times"></i></button></div>
+        <div class="cart-items" id="cartItems" role="list" aria-label="Productos en el carrito"></div>
+        <div class="cart-footer">
+            <div class="cart-summary"><div class="summary-row"><span class="label">Subtotal</span><span class="value" id="cartSubtotal">S/ 0.00</span></div><div class="summary-row igv"><span class="label">IGV (18%)</span><span class="value" id="cartIgv">S/ 0.00</span></div><div class="summary-row total"><span class="label">Total</span><span class="value" id="cartTotal">S/ 0.00</span></div></div>
+            <div class="cart-checkout"><button class="btn btn-primary btn-lg" id="checkoutPrestashop" disabled><i class="fas fa-shop"></i> Generar Pedido PrestaShop</button><button class="btn btn-whatsapp btn-lg" id="checkoutWhatsApp" disabled><i class="fab fa-whatsapp"></i> Pedir por WhatsApp Business</button></div>
+        </div>
+    </aside>
+    <div class="backdrop" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header"><h2 class="modal-title" id="modalTitle">Vista Rápida</h2><button class="modal-close" id="modalClose" aria-label="Cerrar"><i class="fas fa-times"></i></button></div>
+            <div class="modal-body">
+                <div class="modal-gallery"><div class="modal-main-image"><img id="modalMainImage" src="" alt=""></div><div class="modal-thumbs" id="modalThumbs" role="list" aria-label="Miniaturas"></div></div>
+                <div class="modal-info"><span class="modal-sku" id="modalSku"></span><span class="modal-brand" id="modalBrand"></span><h3 id="modalName" class="modal-name"></h3><div class="modal-price" id="modalPrice"></div><div class="modal-installments" id="modalInstallments"></div><p class="modal-desc" id="modalDesc"></p><div class="modal-specs" id="modalSpecs" aria-label="Especificaciones"></div><div class="modal-stock" id="modalStock"></div><div class="modal-actions"><button class="btn btn-primary" id="modalAddCart"><i class="fas fa-cart-plus"></i> Agregar al Carrito</button><button class="btn btn-whatsapp" id="modalWhatsApp"><i class="fab fa-whatsapp"></i> Consultar por WhatsApp</button></div></div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
